@@ -1,0 +1,3 @@
+[INFO] 15-08-2025 15:37:07 [main] [Listeners.IInvokedMethodListenerClass.afterInvocation(IInvokedMethodListenerClass.java:27)] - Test Case setup passed
+[INFO] 15-08-2025 15:37:07 [main] [Listeners.ITestResultListenerClass.onTestStart(ITestResultListenerClass.java:9)] - Test Case validLoginTest started
+[INFO] 15-08-2025 15:38:40 [main] [Listeners.IInvokedMethodListenerClass.afterInvocation(IInvokedMethodListenerClass.java:27)] - Test Case validLoginTest passed

@@ -1,0 +1,3 @@
+[INFO] 15-08-2025 16:33:23 [main] [Tests.LoginTest.setup(TC01_LoginTest.java:23)] - Starting the browser: edge
+[INFO] 15-08-2025 16:33:24 [main] [Tests.LoginTest.setup(TC01_LoginTest.java:25)] - Navigating to the base URL: https://www.saucedemo.com/v1/
+[INFO] 15-08-2025 16:34:10 [main] [Tests.LoginTest.tearDown(TC01_LoginTest.java:41)] - Browser closed successfully.

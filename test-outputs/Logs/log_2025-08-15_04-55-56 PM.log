@@ -1,0 +1,7 @@
+[INFO] 15-08-2025 16:55:56 [main] [Tests.LoginTest.setup(TC01_LoginTest.java:26)] - Starting the browser: edge
+[INFO] 15-08-2025 16:55:57 [main] [Tests.LoginTest.setup(TC01_LoginTest.java:28)] - Navigating to the base URL: https://www.saucedemo.com/v1/
+[INFO] 15-08-2025 16:55:57 [main] [Listeners.IInvokedMethodListenerClass.afterInvocation(IInvokedMethodListenerClass.java:25)] - Test Case setup passed
+[INFO] 15-08-2025 16:55:58 [main] [Listeners.ITestResultListenerClass.onTestStart(ITestResultListenerClass.java:9)] - Test Case validLoginTest started
+[INFO] 15-08-2025 16:56:21 [main] [Listeners.IInvokedMethodListenerClass.afterInvocation(IInvokedMethodListenerClass.java:25)] - Test Case validLoginTest passed
+[INFO] 15-08-2025 16:56:22 [main] [Tests.LoginTest.tearDown(TC01_LoginTest.java:44)] - Browser closed successfully.
+[INFO] 15-08-2025 16:56:22 [main] [Listeners.IInvokedMethodListenerClass.afterInvocation(IInvokedMethodListenerClass.java:25)] - Test Case tearDown passed

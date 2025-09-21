@@ -1,0 +1,4 @@
+[INFO] 15-09-2025 00:03:50 [main] [Listeners.IInvokedMethodListenerClass.afterInvocation(IInvokedMethodListenerClass.java:21)] - Test Case setup failed
+[INFO] 15-09-2025 00:03:51 [main] [Listeners.ITestResultListenerClass.onTestStart(ITestResultListenerClass.java:9)] - Test Case completeCheckoutProcess started
+[INFO] 15-09-2025 00:03:51 [main] [Listeners.IInvokedMethodListenerClass.afterInvocation(IInvokedMethodListenerClass.java:28)] - Test Case completeCheckoutProcess skipped
+[INFO] 15-09-2025 00:03:51 [main] [Listeners.IInvokedMethodListenerClass.afterInvocation(IInvokedMethodListenerClass.java:28)] - Test Case tearDown skipped

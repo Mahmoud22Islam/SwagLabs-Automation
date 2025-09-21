@@ -1,0 +1,16 @@
+[INFO] 07-09-2025 16:07:58 [main] [Tests.LandingTest.setup(TC02_LandingTest.java:28)] - Starting the browser: chrome
+[INFO] 07-09-2025 16:07:59 [main] [Tests.LandingTest.setup(TC02_LandingTest.java:30)] - Navigating to the base URL: https://www.saucedemo.com/v1/
+[INFO] 07-09-2025 16:07:59 [main] [Listeners.IInvokedMethodListenerClass.afterInvocation(IInvokedMethodListenerClass.java:25)] - Test Case setup passed
+[INFO] 07-09-2025 16:07:59 [main] [Listeners.ITestResultListenerClass.onTestStart(ITestResultListenerClass.java:9)] - Test Case addingRandomItemsToCartTC started
+[ERROR] 07-09-2025 16:08:17 [main] [Pages.LandingPage.getItemsInCart(P02_LandignPage.java:35)] - invalid session id: session deleted as the browser has closed the connection
+from disconnected: unable to send message to renderer
+  (Session info: chrome=139.0.7258.155)
+Build info: version: '4.34.0', revision: '707dcb4246*'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '20.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [1f6120aab0038a12e513bef744ab8691, findElement {using=xpath, value=//span[@class='shopping_cart_badge']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 139.0.7258.155, chrome: {chromedriverVersion: 139.0.7258.154 (9e0d6b2b47f..., userDataDir: C:\Users\MAHMOU~1.ISL\AppDa...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50149}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50149/devtoo..., se:cdpVersion: 139.0.7258.155, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 1f6120aab0038a12e513bef744ab8691
+[INFO] 07-09-2025 16:08:17 [main] [Listeners.IInvokedMethodListenerClass.afterInvocation(IInvokedMethodListenerClass.java:25)] - Test Case addingRandomItemsToCartTC passed
+[INFO] 07-09-2025 16:08:17 [main] [Tests.LandingTest.tearDown(TC02_LandingTest.java:65)] - Browser closed successfully.
+[INFO] 07-09-2025 16:08:17 [main] [Listeners.IInvokedMethodListenerClass.afterInvocation(IInvokedMethodListenerClass.java:25)] - Test Case tearDown passed

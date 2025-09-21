@@ -1,0 +1,4 @@
+[INFO] 16-08-2025 12:32:10 [main] [Tests.LandingTest.setup(AddToCartTC.java:23)] - Starting the browser: edge
+[INFO] 16-08-2025 12:32:11 [main] [Tests.LandingTest.setup(AddToCartTC.java:25)] - Navigating to the base URL: https://www.saucedemo.com/v1/
+[ERROR] 16-08-2025 12:32:33 [main] [Pages.LandingPage.getItemsInCart(P02_LandignPage.java:31)] - Expected condition failed: waiting for Pages.LandingPage$$Lambda$856/0x000001d89e7b6c30@54b44879 (tried for 5 second(s) with 500 milliseconds interval)
+[INFO] 16-08-2025 12:32:33 [main] [Tests.LandingTest.tearDown(AddToCartTC.java:44)] - Browser closed successfully.

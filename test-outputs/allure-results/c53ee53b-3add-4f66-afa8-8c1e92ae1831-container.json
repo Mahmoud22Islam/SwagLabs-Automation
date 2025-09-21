@@ -1,0 +1,1 @@
+{"uuid":"c53ee53b-3add-4f66-afa8-8c1e92ae1831","name":"Tests.AddToCartTC.tearDown","children":["d9ddf2c4-fea7-4a87-b35e-bd1868824936"],"description":"","befores":[],"afters":[{"name":"tearDown","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1756543111669,"stop":1756543111991}],"start":1756543111667,"stop":1756543111991}

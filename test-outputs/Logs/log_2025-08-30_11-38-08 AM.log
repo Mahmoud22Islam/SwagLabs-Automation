@@ -1,0 +1,8 @@
+[INFO] 30-08-2025 11:38:08 [main] [Tests.LandingTest.setup(AddToCartTC.java:28)] - Starting the browser: edge
+[INFO] 30-08-2025 11:38:09 [main] [Tests.LandingTest.setup(AddToCartTC.java:30)] - Navigating to the base URL: https://www.saucedemo.com/v1/
+[INFO] 30-08-2025 11:38:09 [main] [Listeners.IInvokedMethodListenerClass.afterInvocation(IInvokedMethodListenerClass.java:25)] - Test Case setup passed
+[INFO] 30-08-2025 11:38:09 [main] [Listeners.ITestResultListenerClass.onTestStart(ITestResultListenerClass.java:9)] - Test Case addingRandomItemsToCartTC started
+[ERROR] 30-08-2025 11:38:31 [main] [Pages.LandingPage.getItemsInCart(P02_LandignPage.java:32)] - Expected condition failed: waiting for Pages.LandingPage$$Lambda$858/0x000001d7423bd9f8@1f45db49 (tried for 5 second(s) with 500 milliseconds interval)
+[INFO] 30-08-2025 11:38:31 [main] [Listeners.IInvokedMethodListenerClass.afterInvocation(IInvokedMethodListenerClass.java:25)] - Test Case addingRandomItemsToCartTC passed
+[INFO] 30-08-2025 11:38:31 [main] [Tests.LandingTest.tearDown(AddToCartTC.java:56)] - Browser closed successfully.
+[INFO] 30-08-2025 11:38:31 [main] [Listeners.IInvokedMethodListenerClass.afterInvocation(IInvokedMethodListenerClass.java:25)] - Test Case tearDown passed

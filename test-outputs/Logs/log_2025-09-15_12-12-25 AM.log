@@ -1,0 +1,7 @@
+[INFO] 15-09-2025 00:12:25 [main] [Tests.CheckoutTest.setup(CheckoutTest.java:37)] - Starting the browser: chrome
+[INFO] 15-09-2025 00:12:25 [main] [Tests.CheckoutTest.setup(CheckoutTest.java:39)] - Navigating to the base URL: https://www.saucedemo.com/v1/
+[INFO] 15-09-2025 00:12:25 [main] [Listeners.IInvokedMethodListenerClass.afterInvocation(IInvokedMethodListenerClass.java:25)] - Test Case setup passed
+[INFO] 15-09-2025 00:12:26 [main] [Listeners.ITestResultListenerClass.onTestStart(ITestResultListenerClass.java:9)] - Test Case completeCheckoutProcess started
+[INFO] 15-09-2025 00:12:36 [main] [Listeners.IInvokedMethodListenerClass.afterInvocation(IInvokedMethodListenerClass.java:21)] - Test Case completeCheckoutProcess failed
+[INFO] 15-09-2025 00:12:37 [main] [Tests.CheckoutTest.tearDown(CheckoutTest.java:61)] - Browser closed successfully.
+[INFO] 15-09-2025 00:12:37 [main] [Listeners.IInvokedMethodListenerClass.afterInvocation(IInvokedMethodListenerClass.java:25)] - Test Case tearDown passed

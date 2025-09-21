@@ -1,0 +1,7 @@
+[INFO] 30-08-2025 16:13:12 [main] [Tests.LandingTest.setup(AddToCartTC.java:28)] - Starting the browser: edge
+[INFO] 30-08-2025 16:13:13 [main] [Tests.LandingTest.setup(AddToCartTC.java:30)] - Navigating to the base URL: https://www.saucedemo.com/v1/
+[INFO] 30-08-2025 16:13:13 [main] [Listeners.IInvokedMethodListenerClass.afterInvocation(IInvokedMethodListenerClass.java:25)] - Test Case setup passed
+[INFO] 30-08-2025 16:13:13 [main] [Listeners.ITestResultListenerClass.onTestStart(ITestResultListenerClass.java:9)] - Test Case goToCartPageTC started
+[INFO] 30-08-2025 16:13:15 [main] [Listeners.IInvokedMethodListenerClass.afterInvocation(IInvokedMethodListenerClass.java:25)] - Test Case goToCartPageTC passed
+[INFO] 30-08-2025 16:13:15 [main] [Tests.LandingTest.tearDown(AddToCartTC.java:65)] - Browser closed successfully.
+[INFO] 30-08-2025 16:13:15 [main] [Listeners.IInvokedMethodListenerClass.afterInvocation(IInvokedMethodListenerClass.java:25)] - Test Case tearDown passed

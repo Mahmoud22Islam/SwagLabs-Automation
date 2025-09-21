@@ -1,0 +1,1 @@
+{"uuid":"8f00b8f3-c5da-415c-a609-d1e9197f94f5","name":"Tests.TC03_CartTest.setup","children":["febf6b2d-e264-4839-b8b3-4b89a5cf7701"],"description":"","befores":[{"name":"setup","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1757250516656,"stop":1757250519328}],"afters":[],"start":1757250516655,"stop":1757250519328}

@@ -1,0 +1,6 @@
+[INFO] 14-09-2025 23:39:51 [main] [Tests.CheckoutTest.setup(CheckoutTest.java:37)] - Starting the browser: chrome
+[INFO] 14-09-2025 23:40:26 [main] [Tests.CheckoutTest.setup(CheckoutTest.java:39)] - Navigating to the base URL: https://www.saucedemo.com/v1/
+[INFO] 14-09-2025 23:40:26 [main] [Listeners.IInvokedMethodListenerClass.afterInvocation(IInvokedMethodListenerClass.java:21)] - Test Case setup failed
+[INFO] 14-09-2025 23:40:26 [main] [Listeners.ITestResultListenerClass.onTestStart(ITestResultListenerClass.java:9)] - Test Case completeCheckoutProcess started
+[INFO] 14-09-2025 23:40:26 [main] [Listeners.IInvokedMethodListenerClass.afterInvocation(IInvokedMethodListenerClass.java:28)] - Test Case completeCheckoutProcess skipped
+[INFO] 14-09-2025 23:40:27 [main] [Listeners.IInvokedMethodListenerClass.afterInvocation(IInvokedMethodListenerClass.java:28)] - Test Case tearDown skipped

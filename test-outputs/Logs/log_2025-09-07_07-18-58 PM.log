@@ -1,0 +1,9 @@
+[INFO] 07-09-2025 19:18:58 [main] [Tests.CartTest.setup(TC03_CartTest.java:30)] - Starting the browser: chrome
+[INFO] 07-09-2025 19:18:59 [main] [Tests.CartTest.setup(TC03_CartTest.java:32)] - Navigating to the base URL: https://www.saucedemo.com/v1/
+[INFO] 07-09-2025 19:18:59 [main] [Listeners.IInvokedMethodListenerClass.afterInvocation(IInvokedMethodListenerClass.java:25)] - Test Case setup passed
+[INFO] 07-09-2025 19:19:00 [main] [Listeners.ITestResultListenerClass.onTestStart(ITestResultListenerClass.java:9)] - Test Case verifyTotalPriceInCart started
+[INFO] 07-09-2025 19:19:01 [main] [Tests.CartTest.verifyTotalPriceInCart(TC03_CartTest.java:43)] - Total price of selected products: Total Price: 79.98$
+[INFO] 07-09-2025 19:19:01 [main] [Tests.CartTest.verifyTotalPriceInCart(TC03_CartTest.java:44)] - Navigating to the cart page.
+[INFO] 07-09-2025 19:19:07 [main] [Listeners.IInvokedMethodListenerClass.afterInvocation(IInvokedMethodListenerClass.java:21)] - Test Case verifyTotalPriceInCart failed
+[INFO] 07-09-2025 19:19:08 [main] [Tests.CartTest.tearDown(TC03_CartTest.java:58)] - Browser closed successfully.
+[INFO] 07-09-2025 19:19:08 [main] [Listeners.IInvokedMethodListenerClass.afterInvocation(IInvokedMethodListenerClass.java:25)] - Test Case tearDown passed

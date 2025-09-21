@@ -1,0 +1,3 @@
+[INFO] 16-08-2025 11:48:05 [main] [Tests.LandingTest.setup(AddToCartTC.java:23)] - Starting the browser: edge
+[INFO] 16-08-2025 11:48:06 [main] [Tests.LandingTest.setup(AddToCartTC.java:25)] - Navigating to the base URL: https://www.saucedemo.com/v1/
+[INFO] 16-08-2025 11:48:09 [main] [Tests.LandingTest.tearDown(AddToCartTC.java:44)] - Browser closed successfully.

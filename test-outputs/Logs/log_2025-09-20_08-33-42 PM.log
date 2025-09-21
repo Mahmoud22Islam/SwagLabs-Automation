@@ -1,0 +1,8 @@
+[INFO] 20-09-2025 20:33:42 [main] [Tests.FinishCheckOutTest.setup(FinishCheckOutTest.java:35)] - Starting the browser: edge
+[INFO] 20-09-2025 20:33:43 [main] [Tests.FinishCheckOutTest.setup(FinishCheckOutTest.java:37)] - Navigating to the base URL: https://www.saucedemo.com/v1/
+[INFO] 20-09-2025 20:33:43 [main] [Listeners.IInvokedMethodListenerClass.afterInvocation(IInvokedMethodListenerClass.java:25)] - Test Case setup passed
+[INFO] 20-09-2025 20:33:43 [main] [Listeners.ITestResultListenerClass.onTestStart(ITestResultListenerClass.java:9)] - Test Case finishCheckoutProcess started
+[INFO] 20-09-2025 20:33:49 [main] [Tests.FinishCheckOutTest.finishCheckoutProcess(FinishCheckOutTest.java:54)] - Total amount is correct in the overview page.
+[INFO] 20-09-2025 20:33:49 [main] [Listeners.IInvokedMethodListenerClass.afterInvocation(IInvokedMethodListenerClass.java:25)] - Test Case finishCheckoutProcess passed
+[INFO] 20-09-2025 20:33:50 [main] [Tests.FinishCheckOutTest.tearDown(FinishCheckOutTest.java:63)] - Browser closed successfully.
+[INFO] 20-09-2025 20:33:50 [main] [Listeners.IInvokedMethodListenerClass.afterInvocation(IInvokedMethodListenerClass.java:25)] - Test Case tearDown passed

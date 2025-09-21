@@ -1,0 +1,1 @@
+{"uuid":"574ab93c-3a09-4df7-b364-0bda690bed94","name":"Tests.CheckoutTest.setup","children":["a935d8ee-e55d-4359-966f-1ccbc4326f0a"],"description":"","befores":[{"name":"setup","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1757770481019,"stop":1757770485335}],"afters":[],"start":1757770481018,"stop":1757770485335}
